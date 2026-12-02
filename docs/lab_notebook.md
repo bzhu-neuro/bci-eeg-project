@@ -72,3 +72,21 @@ frequencies that I want.
 
 **Next step:** To make another filter: CSP
 (Common Spatial Patterns)
+
+##
+
+Day 4: 2026-12-01
+
+**Goal today:** Learn and code CSP filter and
+learn GED (general eigendecomposition)
+
+**What I did:** I read three different sources 
+to learn the steps to code a CSP filter.
+
+**Result / observation:** N/A
+
+**Problem or surprise (if any):** The dimensions
+were very tricky as one small step creates an
+large error.
+
+**Next step:** Pipelines
