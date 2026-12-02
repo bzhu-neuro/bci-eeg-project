@@ -56,3 +56,19 @@ that synthesized data and ran tests to check if it works.
 **Problem or surprise (if any):** N/A
 
 **Next step:** Start making a filter.
+
+##
+
+Day 3: 2026-12-01
+
+**Goal today:** Start making a filter.
+
+**What I did:** Use a butter filter to filter out
+frequencies that I want.
+
+**Result / observation:** N/A
+
+**Problem or surprise (if any):** N/A
+
+**Next step:** To make another filter: CSP
+(Common Spatial Patterns)
