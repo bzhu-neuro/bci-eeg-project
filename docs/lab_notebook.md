@@ -122,8 +122,25 @@ pipeline.
 
 **Problem or surprise (if any):** Figuring out the
 the LOSO (Leave One Subject Out) part of how to code
-that it picks one to test and the others to trian.
+that it picks one to test and the others to train.
 
 **Next step:** Starting writing the scripts that 
 use all the functions I've made.
 
+##
+
+Day 6: 2026-12-16
+
+**Goal today:** Input the pre-writen tests to check
+how the functions worked.
+
+**What I did:** Wrote a test to check that pure data
+is around 50% while data that were trained was higher
+than 50%.
+
+**Result / observation:** N/A
+
+**Problem or surprise (if any):** Downloaded Claude
+Code and it works a bit too well.
+
+**Next step:** The next step of the last day.
