@@ -90,3 +90,40 @@ were very tricky as one small step creates an
 large error.
 
 **Next step:** Pipelines
+
+##
+
+Day 5: 2026-12-12
+
+**Goal today:** Came back after a while and
+started to code while reviewing.
+
+**What I did:** N/A
+
+**Result / observation:** N/A
+
+**Problem or surprise (if any):** N/A
+
+**Next step:** Finish coding the funcitons
+for the pipelines.
+
+
+##
+
+Day 6: 2026-12-15
+
+**Goal today:** Finishing coding the functions which
+do cross validation/LOSO on the data.
+
+**What I did:** Made 3 functions that finish off the
+pipeline.
+
+**Result / observation:** N/A
+
+**Problem or surprise (if any):** Figuring out the
+the LOSO (Leave One Subject Out) part of how to code
+that it picks one to test and the others to trian.
+
+**Next step:** Starting writing the scripts that 
+use all the functions I've made.
+
