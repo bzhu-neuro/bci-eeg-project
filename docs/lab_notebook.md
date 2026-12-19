@@ -129,7 +129,7 @@ use all the functions I've made.
 
 ##
 
-Day 6: 2026-12-16
+Day 7: 2026-12-16
 
 **Goal today:** Input the pre-writen tests to check
 how the functions worked.
@@ -144,3 +144,21 @@ than 50%.
 Code and it works a bit too well.
 
 **Next step:** The next step of the last day.
+
+
+##
+
+Day 8: 2026-12-18
+
+**Goal today:** Build a script to display all the data.
+
+**What I did:** Use pyplot to plot the Accuracy of each
+subject of bandpower, csp, and LOSO.
+
+**Result / observation:** Most of the synthetic data was
+above the threshold.
+
+**Problem or surprise (if any):** N/A
+
+**Next step:** Write another script to compare csp and
+bandpower of their cross validated accuracy.
