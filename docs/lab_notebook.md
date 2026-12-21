@@ -162,3 +162,21 @@ above the threshold.
 
 **Next step:** Write another script to compare csp and
 bandpower of their cross validated accuracy.
+
+##
+
+Day 9: 2026-12-21
+
+**Goal today:** Instead of using synthetic data, 
+do (nearly) the same thing as last time with real data.
+
+**What I did:** Use pyplot to plot the Accuracy of each
+subject of bandpower, csp. Also use the p_value function
+to see if it was within reason.
+
+**Result / observation:** Some real data was below the
+threshold.
+
+**Problem or surprise (if any):** N/A
+
+**Next step:** Start Phase 3!
