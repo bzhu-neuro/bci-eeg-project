@@ -180,3 +180,23 @@ threshold.
 **Problem or surprise (if any):** N/A
 
 **Next step:** Start Phase 3!
+
+##
+
+Day 10: 2026-12-23
+
+**Goal today:** Start Phase 3 by reading the
+procedure, use AI to summarize 3 papers
+and make a function synthetic sync to that tracks both 
+when during rest and at task.
+
+**What I did:** Summarize a few articles. Then
+in bci_eeg folder in source code, I made a 
+function that syncs the frequencies at rest
+and at work.
+
+**Result / observation:** N/A
+
+**Problem or surprise (if any):** N/A
+
+**Next step:** Continue
