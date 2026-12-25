@@ -199,4 +199,21 @@ and at work.
 
 **Problem or surprise (if any):** N/A
 
-**Next step:** Continue
+**Next step:** Continue with tests
+
+##
+
+Day 10: 2026-12-23
+
+**Goal today:** Check if synthetic_sync function
+actually works with tests.
+
+**What I did:** Made tests to check synthetic_sync.
+
+**Result / observation:** N/A
+
+**Problem or surprise (if any):** There were some errors
+like how I had to put white noise before mixing instead of
+after and that I forgot to assign the mixing to something.
+
+**Next step:** 
