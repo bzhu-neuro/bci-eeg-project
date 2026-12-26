@@ -16,6 +16,39 @@ import numpy as np
 def make_synthetic_mi(n_trials=60, n_channels=8, sfreq=160.0, duration=3.0,
                       erd_depth=0.6, amplitude=1.0, mixing_strength=0.3,
                       seed=0, mixing=None):
+    """
+    Generate two-class synthetic motor-imagery trials.
+
+    See the module docstring for the signal model.
+
+    Parameters
+    ----------
+    n_trials : int
+        Total number of trials, split as evenly as possible between classes.
+    n_channels : int
+        Number of channels, and of sources (at least two).
+    sfreq : float
+        Sampling rate in Hz.
+    duration : float
+        Trial length in seconds.
+    erd_depth : float
+        Fraction by which the oscillation is suppressed, from 0 (no class
+        difference) to 1 (fully suppressed).
+    amplitude : float
+        Amplitude of the unsuppressed oscillations; noise has unit variance.
+    mixing_strength : float
+        Size of the random part of the mixing matrix. Ignored if mixing is given.
+    seed : int
+        Random seed.
+    mixing : ndarray, shape (n_channels, n_channels), optional
+        Source-to-channel matrix. Default is identity plus random values.
+
+    Returns
+    -------
+    X : ndarray, shape (n_trials, n_channels, n_times)
+    y : ndarray, shape (n_trials,)
+        Labels in random order: 0 = left imagery, 1 = right imagery.
+    """
     n_times = int(sfreq * duration)
     times = np.arange(n_times)/sfreq
 

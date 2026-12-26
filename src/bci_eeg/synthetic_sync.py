@@ -15,6 +15,46 @@ def make_synthetic_sync(n_trials=40, n_channels=6, n_coupled=4, sfreq=160.0,
                         duration=2.0, k_rest=20.0, k_task=2.0,
                         amp_rest=1.0, amp_task=1.0, noise=0.3, f0=10.0,
                         freq_spread=0.5, phase_noise=1.0, mixing=None, seed=0):
+    """
+    Generate "rest" and "task" trials from noisy Kuramoto oscillators.
+
+    Each channel is the cosine of one oscillator's phase plus white noise. The
+    first n_coupled oscillators attract each other's phases; the others run
+    independently. The first 0.5 s of simulation is discarded.
+
+    Parameters
+    ----------
+    n_trials : int
+        Number of trials per condition.
+    n_channels : int
+        Number of channels (one oscillator each).
+    n_coupled : int
+        Number of coupled channels, starting from channel 0.
+    sfreq : float
+        Sampling rate in Hz; also sets the simulation step.
+    duration : float
+        Trial length in seconds.
+    k_rest, k_task : float
+        Coupling strength in each condition.
+    amp_rest, amp_task : float
+        Oscillation amplitude in each condition.
+    noise : float
+        Standard deviation of the white noise, added before mixing.
+    f0 : float
+        Mean oscillator frequency in Hz.
+    freq_spread : float
+        Standard deviation of the oscillator frequencies in Hz.
+    phase_noise : float
+        Strength of the random phase drift.
+    mixing : ndarray, shape (n_channels, n_channels), optional
+        Source-to-channel matrix mimicking volume conduction. Default is none.
+    seed : int
+        Random seed.
+
+    Returns
+    -------
+    X_rest, X_task : ndarray, shape (n_trials, n_channels, n_times)
+    """
     n_times = int(round(sfreq * duration))
     n_total = 2 * n_trials
     rng = np.random.default_rng(seed)
